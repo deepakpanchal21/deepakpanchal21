@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Deepak Panchal 👋</h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+at+PwC+UK;.NET+%7C+Azure+%7C+Microsoft+Fabric+%7C+Python;Data+Science+with+Python+and+Microsoft+Fabric;Building+custom+AI+agents+with+RAG;Building+scalable%2C+cloud-native+systems" alt="Typing intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+at+PwC+UK;.NET+%7C+Azure+%7C+Microsoft+Fabric+%7C+Python;Data+Science+with+Python+and+Microsoft+Fabric;Building+Custom+AI+Agents;Building+scalable%2C+cloud-native+systems" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ I enjoy the full journey of a product: understanding the problem, shaping the ar
 | | |
 |---|---|
 | 📊 **Data platforms on Microsoft Fabric** | Building Fabric Pipelines and Python Notebooks that turn large financial datasets into reliable, analytics-ready data |
-| 🤖 **AI agents and spec-driven development** | Designing custom AI agents grounded with RAG, guided by clear specifications so they are reliable, testable and ready for production |
+| 🤖 **AI agents and spec-driven development** | Designing custom AI agents guided by clear specifications so they are reliable, testable and ready for production |
 | ☁️ **Cloud-native delivery** | Designing and shipping services on Azure App Service, API Management, Service Bus and Cosmos DB |
 | 🧩 **Microservices and APIs** | Building robust ASP.NET Core Web APIs, API gateways and event-driven integrations with Kafka |
 | 🏛️ **Clean architecture** | Applying SOLID principles, design patterns and object-oriented design to keep code easy to change |
