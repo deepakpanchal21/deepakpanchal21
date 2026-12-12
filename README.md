@@ -1,7 +1,11 @@
 <h1 align="center">Hi, I'm Deepak Panchal 👋</h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+at+PwC+UK;.NET+%7C+Azure+%7C+Microsoft+Fabric+%7C+Python;Data+Science+with+Python+and+Microsoft+Fabric;Building+Custom+AI+Agents;Building+scalable%2C+cloud-native+systems" alt="Typing intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+at+PwC+UK;.NET+%7C+Azure+%7C+Microsoft+Fabric+%7C+Python;Data+Science+with+Python+and+Microsoft+Fabric;Building+Custom+AI+Agents;Building+scalable%2C+cloud-native+systems&v=3" alt="Typing intro" /></a>
+</p>
+
+<p align="center">
+  <b>Senior Software Engineer · .NET and Azure · Data and AI · London, UK</b>
 </p>
 
 <p align="center">
@@ -10,19 +14,24 @@
   <img src="https://img.shields.io/badge/Location-London%2C%20UK-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="London, UK" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-12%20years-0A66C2?style=flat-square" alt="12 years of experience" />
+  <img src="https://img.shields.io/badge/Microsoft-Certified-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Certified" />
+  <img src="https://img.shields.io/badge/Enterprise-Global%20clients-2E7D32?style=flat-square" alt="Global enterprise clients" />
+  <img src="https://img.shields.io/badge/Award-Werner%20von%20Siemens-009999?style=flat-square" alt="Werner von Siemens Award" />
+</p>
+
 ---
 
 ### 👨‍💻 About me
 
-I'm a Senior Software Engineer with **12 years of experience** designing, building and modernising enterprise software. I specialise in backend development with **.NET** and **Microsoft Azure**, turning complex business requirements into secure, scalable and maintainable systems.
+I'm a Senior Software Engineer with **12 years of experience** building enterprise software for global organisations, including **PwC**, **Siemens** and **Hewlett Packard** (through Capgemini).
 
-I enjoy the full journey of a product: understanding the problem, shaping the architecture, writing clean code and supporting it in production.
+I design and deliver **cloud-native systems on Microsoft Azure**, from backend services in **.NET** to data platforms on **Microsoft Fabric** and **custom AI agents**. I care about clean architecture, reliable delivery and building software that teams can trust in production.
 
 - 🔭 Currently a **Senior Software Engineer (Manager)** at **PwC UK**, delivering cloud-native solutions on Microsoft Azure for a global financial markets client
 - 📊 Working day to day with **Microsoft Fabric**, Fabric Pipelines, Notebooks, **Python** and **.NET** on cloud-native distributed systems with a data science focus
 - 🤖 Building **custom AI agents** and applying **spec-driven development** to ship AI-powered features with clarity and confidence
-- 🏗️ Previously **Lead Developer** at **Siemens Digital Industries Software**, **Module Lead** at **HotelHub** and **Senior Technical Consultant** at **Capgemini** for Hewlett Packard (HP, HPE, HPI)
-- 🏆 Recipient of the **Werner von Siemens Award** and two **Project Star Awards**
 - 💬 Happy to talk about AI agents, .NET, Azure, Microsoft Fabric, microservices, API design and clean architecture
 
 ---
@@ -38,6 +47,24 @@ I enjoy the full journey of a product: understanding the problem, shaping the ar
 | 🏛️ **Clean architecture** | Applying SOLID principles, design patterns and object-oriented design to keep code easy to change |
 | 🔄 **End-to-end ownership** | Taking work from requirements and design through testing, release and support with Azure DevOps |
 | 🤝 **Leadership** | Leading modules and teams, mentoring developers and working closely with stakeholders in Agile teams |
+
+---
+
+### 💼 Career journey
+
+| Company | Role | Focus |
+|---|---|---|
+| **PwC UK** | Senior Software Engineer (Manager) | Data and AI solutions on Microsoft Azure and Microsoft Fabric for a global financial markets client |
+| **Siemens Digital Industries Software** | Lead Developer | Backend services and APIs for industrial software products |
+| **HotelHub** | Module Lead | Leading delivery of product modules end to end |
+| **Capgemini** (client: Hewlett Packard) | Senior Technical Consultant | Enterprise applications for HP, HPE and HPI |
+
+---
+
+### 🏆 Recognition
+
+- **Werner von Siemens Award**
+- **Project Star Award** (twice)
 
 ---
 
@@ -71,8 +98,7 @@ I enjoy the full journey of a product: understanding the problem, shaping the ar
 
 ### 🎓 Education
 
-- **B.E., Information Technology**, Rajasthan University
-- **Diploma, Information Technology**, Polytechnic College, Udaipur
+- **Bachelor of Engineering (B.E.), Information Technology**, University of Rajasthan
 
 ---
 
