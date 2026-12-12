@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Deepak Panchal 👋</h1>
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+at+PwC+UK;.NET+%7C+Azure+%7C+Microsoft+Fabric+%7C+Python;Building+scalable%2C+cloud-native+systems" alt="Typing intro" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=0A66C2&center=true&vCenter=true&width=620&lines=Senior+Software+Engineer+at+PwC+UK;.NET+%7C+Azure+%7C+Microsoft+Fabric+%7C+Python;Building+custom+AI+agents+with+RAG;Building+scalable%2C+cloud-native+systems" alt="Typing intro" /></a>
 </p>
 
 <p align="center">
@@ -20,9 +20,10 @@ I enjoy the full journey of a product: understanding the problem, shaping the ar
 
 - 🔭 Currently a **Senior Software Engineer (Manager)** at **PwC UK**, delivering cloud-native solutions on Microsoft Azure for a global financial markets client
 - 📊 Working day to day with **Microsoft Fabric**, Fabric Pipelines, Notebooks, **Python** and **.NET** on cloud-native distributed systems with a data science focus
+- 🤖 Building **custom AI agents** and applying **spec-driven development** to ship AI-powered features with clarity and confidence
 - 🏗️ Previously **Lead Developer** at **Siemens Digital Industries Software**, **Module Lead** at **HotelHub** and **Senior Technical Consultant** at **Capgemini** for Hewlett Packard (HP, HPE, HPI)
 - 🏆 Recipient of the **Werner von Siemens Award** and two **Project Star Awards**
-- 💬 Happy to talk about .NET, Azure, Microsoft Fabric, microservices, API design and clean architecture
+- 💬 Happy to talk about AI agents, .NET, Azure, Microsoft Fabric, microservices, API design and clean architecture
 
 ---
 
@@ -31,6 +32,7 @@ I enjoy the full journey of a product: understanding the problem, shaping the ar
 | | |
 |---|---|
 | 📊 **Data platforms on Microsoft Fabric** | Building Fabric Pipelines and Python Notebooks that turn large financial datasets into reliable, analytics-ready data |
+| 🤖 **AI agents and spec-driven development** | Designing custom AI agents grounded with RAG, guided by clear specifications so they are reliable, testable and ready for production |
 | ☁️ **Cloud-native delivery** | Designing and shipping services on Azure App Service, API Management, Service Bus and Cosmos DB |
 | 🧩 **Microservices and APIs** | Building robust ASP.NET Core Web APIs, API gateways and event-driven integrations with Kafka |
 | 🏛️ **Clean architecture** | Applying SOLID principles, design patterns and object-oriented design to keep code easy to change |
@@ -47,10 +49,11 @@ I enjoy the full journey of a product: understanding the problem, shaping the ar
 
 **Backend:** C# · .NET Core · ASP.NET Core Web API · ASP.NET MVC · Entity Framework · LINQ · SignalR · WCF  
 **Azure:** App Service · API Management · Service Bus · Cosmos DB · Azure DevOps · Azure AI  
-**Data and AI:** Microsoft Fabric · Fabric Pipelines · Notebooks · Python · Data Science  
+**AI:** Custom AI Agents · RAG (Retrieval-Augmented Generation) · Spec-Driven Development · Azure AI  
+**Data:** Microsoft Fabric · Fabric Pipelines · Notebooks · Python · Data Science  
 **Data and messaging:** SQL Server · PL/SQL · Elasticsearch · Kafka  
 **Frontend:** React · JavaScript · jQuery · HTML  
-**Practices:** Cloud-native distributed systems · Microservices · API Gateway · SOLID · Design Patterns · OOAD · Agile
+**Practices:** Spec-driven development · Cloud-native distributed systems · Microservices · API Gateway · SOLID · Design Patterns · OOAD · Agile
 
 ---
 
